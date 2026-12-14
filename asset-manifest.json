@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Priyansh-Portfolio/static/css/main.e40cf1a8.css",
-    "main.js": "/Priyansh-Portfolio/static/js/main.17791bd5.js",
+    "main.css": "/Priyansh-Portfolio/static/css/main.92e3164c.css",
+    "main.js": "/Priyansh-Portfolio/static/js/main.b447bbb7.js",
     "index.html": "/Priyansh-Portfolio/index.html",
-    "main.e40cf1a8.css.map": "/Priyansh-Portfolio/static/css/main.e40cf1a8.css.map",
-    "main.17791bd5.js.map": "/Priyansh-Portfolio/static/js/main.17791bd5.js.map"
+    "main.92e3164c.css.map": "/Priyansh-Portfolio/static/css/main.92e3164c.css.map",
+    "main.b447bbb7.js.map": "/Priyansh-Portfolio/static/js/main.b447bbb7.js.map"
   },
   "entrypoints": [
-    "static/css/main.e40cf1a8.css",
-    "static/js/main.17791bd5.js"
+    "static/css/main.92e3164c.css",
+    "static/js/main.b447bbb7.js"
   ]
 }
